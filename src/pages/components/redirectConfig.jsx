@@ -179,6 +179,31 @@ const redirectConfig = {
       },
       ui: { lang: "zh", mobile: "Opening Sky...", pc: "启动光·遇...", error: "Please download at " }
     }
+  },
+
+  // =========================
+  // PETIT PLANET
+  // =========================
+  planet: {
+    global: {
+      uris: { mobile: "petitplanetos://", pc: "hyp-global://launchgame?gamebiz=hyg_global&openGame=true" },
+      downloads: { android: "https://hoyo.link/GaIvqWjZG", ios: "https://hoyo.link/GaIvqWjZG", pc: HOYO_PLAY_GLOBAL },
+      ui: { 
+        lang: "en", 
+        mobile: "Opening Petit Planet...", pc: "Opening HoYoPlay...", 
+        error: "If the game fails to open, please download it " 
+      }
+    },
+    cn: {
+      uris: { mobile: "petitplanet://", pc: "hyp-cn://launchgame?gamebiz=hyg_cn&openGame=true" },
+      downloads: { ios: "https://act-api-takumi.mihoyo.com/event/download_porter/link/hyg_cn/official/ios_default", android: "https://act-api-takumi.mihoyo.com/event/download_porter/link/hyg_cn/official/android_default", pc: HOYO_PLAY_CN },
+      ui: { lang: "zh", mobile: "启动原神...", pc: "启动米哈游启动器...", error: "如果游戏无法打开，请前往官网下载 " }
+    },
+    vn: {
+      uris: { mobile: "petitplanetvn://", pc: "hyp-global://launchgame?gamebiz=hyg_global&openGame=true" },
+      downloads: { android: "https://hoyo.link/GaIvqWjZG", ios: "https://hoyo.link/GaIvqWjZG", pc: HOYO_PLAY_GLOBAL },
+      ui: { lang: "vi", mobile: "Đang mở Genshin Impact - Funtap...", pc: "Đang mở HoYoPlay...", error: "Nếu trò chơi không mở, vui lòng tải tại " }
+    }
   }
 };
 
